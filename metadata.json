@@ -1,0 +1,6 @@
+{
+  "name": "VanVaani — Wildlife Emergency Response Network",
+  "description": "Multilingual wildlife emergency reporting and forest ranger coordination platform for rural communities around Udaipur, Rajasthan.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
